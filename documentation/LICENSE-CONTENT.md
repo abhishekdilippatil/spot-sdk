@@ -1,6 +1,6 @@
 # Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-Copyright © 2026 Abhishek Patil. All rights reserved, subject to the permissions granted under this licence.
+Copyright © 2026 Abhishek Patil, Niraj Ladhe. All rights reserved, subject to the permissions granted under this licence.
 
 Unless otherwise indicated, original creative materials in this repository, including images, graphics, videos, animations, written content, documentation, and other non-software materials, are licensed under the Creative Commons Attribution 4.0 International Licence (CC BY 4.0).
 
